@@ -1,0 +1,10 @@
+node_modules
+dist
+.expo
+.expo-shared
+.git
+.gitignore
+Dockerfile
+docker-compose.yml
+*.log
+README.md

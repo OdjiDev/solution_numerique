@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "Solution Numérique",
+    "slug": "solution-numerique",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "scheme": "numeriquesolution",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "plugins": ["expo-router"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.numeriquesolution.vitrine"
+    },
+    "android": {
+      "package": "com.numeriquesolution.vitrine",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/logo.png",
+      "name": "Solution Numérique",
+      "shortName": "Solution Num.",
+      "lang": "fr"
+    }
+  }
+}
